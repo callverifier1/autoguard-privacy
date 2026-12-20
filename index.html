@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AutoGuard: PII Shield for AI Assistants</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.65;
+      padding: 0 16px 64px;
+    }
+    header {
+      background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+      border-bottom: 1px solid #ddd6fe;
+      margin: 0 -16px 36px;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #c4b5fd;
+      color: #5b21b6;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #4c1d95;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      font-size: 14px;
+      color: #475569;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .summary {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      color: #14532d;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+      font-size: 15px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6d28d9;
+      margin-bottom: 10px;
+    }
+    p + p { margin-top: 10px; }
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 12.5px;
+      background: #f1f5f9;
+      color: #334155;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    pre {
+      background: #1e1b4b;
+      color: #ede9fe;
+      padding: 14px 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin: 12px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      color: #475569;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    tr:last-child td { border-bottom: none; }
+    a { color: #6d28d9; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">AutoGuard — PII Shield for AI Assistants</div>
+    <h1>Privacy Policy</h1>
+    <p>Effective Date: December 19, 2026 &nbsp;·&nbsp; Last Updated: December 19, 2026</p>
+  </header>
+
+  <main>
+    <div class="summary">
+      <strong>Summary:</strong> AutoGuard does <strong>not</strong> collect, transmit, sell, or share any personal data or browsing data. All detection, masking, and restoration happen <strong>100% locally inside your browser</strong>.
+    </div>
+
+    <section class="card">
+      <h2>1. Data Collection</h2>
+      <p>AutoGuard collects <strong>no data of any kind</strong>. Specifically, AutoGuard does not:</p>
+      <ul>
+        <li>Send prompt text, detected entities, or AI responses to any server</li>
+        <li>Use analytics, telemetry, crash reporting, ads, or tracking scripts</li>
+        <li>Create user accounts or collect names, emails, or identifiers</li>
+        <li>Sell, rent, or transfer user data to third parties</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. How Data Is Processed Locally</h2>
+      <p>AutoGuard operates exclusively on supported AI assistant websites (<code>chatgpt.com</code>, <code>chat.openai.com</code>, and <code>claude.ai</code>):</p>
+      <ul>
+        <li><strong>Prompt Inspection &amp; Masking:</strong> When you attempt to send a prompt, AutoGuard scans the text locally in memory using built-in regex/checksum detectors and any custom rules you define.</li>
+        <li><strong>Unmasked Viewer:</strong> When you click "See Unmasked Values" under an assistant reply, AutoGuard opens a local <code>chrome-extension://</code> page and passes the masked text and session token map locally (via <code>sessionStorage</code>, cleared immediately upon read, or local <code>postMessage</code> from the opener tab) to restore values on your screen.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Local Storage</h2>
+      <p>AutoGuard stores only the following data on your device. None of it leaves your browser or is synced externally:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Storage Location</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Extension settings (enabled entity types, placeholder format, allow-list, custom regex rules, per-site toggles, auto-send settings)</td>
+            <td><code>chrome.storage.local</code></td>
+            <td>Remember your preferences locally</td>
+          </tr>
+          <tr>
+            <td>Audit log (timestamp, site hostname, entity type, placeholder token such as <code>[EMAIL_1]</code>, character length)</td>
+            <td><code>chrome.storage.local</code></td>
+            <td>Provide a local record of masking events (<strong>original sensitive values are never stored</strong>)</td>
+          </tr>
+          <tr>
+            <td>Per-tab session token maps &amp; masked counts</td>
+            <td><code>chrome.storage.session</code> / page memory</td>
+            <td>Map placeholders consistently during a tab session; cleared when the tab or browser closes</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">You can view, export, or delete your audit log and settings at any time from the AutoGuard <strong>Options</strong> page, or by uninstalling the extension.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Network Access &amp; Security</h2>
+      <p>AutoGuard enforces the following Content Security Policy in <code>manifest.json</code>:</p>
+      <pre>default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none';</pre>
+      <p>The <code>connect-src 'none'</code> directive is enforced by Chrome at the browser platform level, preventing the extension from making network requests.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Permissions Used</h2>
+      <ul>
+        <li><strong><code>storage</code>:</strong> Saves settings and the metadata-only audit log locally on your device.</li>
+        <li><strong><code>activeTab</code>:</strong> Reads the active tab's hostname when you open the popup to display accurate per-site protection status.</li>
+        <li><strong>Host permissions (<code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>claude.ai</code>):</strong> Injects AutoGuard's content script only on these supported sites to intercept sends, display the local Preview Modal, apply masks, and show the "See Unmasked Values" button.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Third-Party Services</h2>
+      <p>AutoGuard does not integrate with any third-party analytics, advertising, cloud storage, or API services. Prompts you choose to submit (masked or unmasked) are sent directly by your browser to the AI service you are visiting (ChatGPT or Claude) under that service's own privacy policy.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>Because AutoGuard does not collect any personal information from any user, it does not knowingly collect personal information from children under 13.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Changes to This Policy</h2>
+      <p>If AutoGuard's data handling practices ever change, this policy will be updated with a revised "Last Updated" date before any updated version is released.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Contact</h2>
+      <p>If you have questions about this privacy policy or AutoGuard's privacy architecture, please contact:</p>
+      <p><strong>Email:</strong> <a href="mailto:callverifier1@gmail.com">callverifier1@gmail.com</a></p>
+      <p><strong>Repository:</strong> <a href="https://github.com/callverifier1/autoguard-privacy" target="_blank" rel="noopener">github.com/callverifier1/autoguard-privacy</a></p>
+    </section>
+
+    <footer>
+      AutoGuard — PII Shield for AI Assistants · 100% Local Processing
+    </footer>
+  </main>
+</body>
+</html>
